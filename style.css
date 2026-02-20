@@ -1,0 +1,122 @@
+body
+{
+
+font-family: Arial;
+
+margin: 0;
+
+scroll-behavior: smooth;
+
+}
+
+
+
+header
+{
+
+background: black;
+
+color: white;
+
+padding: 15px;
+
+display: flex;
+
+justify-content: space-between;
+
+}
+
+
+
+nav a
+{
+
+color: white;
+
+margin: 10px;
+
+text-decoration: none;
+
+}
+
+
+
+nav a:hover
+{
+
+color: yellow;
+
+}
+
+
+
+section
+{
+
+padding: 50px;
+
+text-align: center;
+
+}
+
+
+
+.card
+{
+
+background: lightgray;
+
+margin: 20px;
+
+padding: 20px;
+
+border-radius: 10px;
+
+transition: 0.3s;
+
+}
+
+
+
+.card:hover
+{
+
+transform: scale(1.1);
+
+background: orange;
+
+}
+
+
+
+footer
+{
+
+background: black;
+
+color: white;
+
+text-align: center;
+
+padding: 10px;
+
+}
+
+
+
+/* Responsive */
+
+@media(max-width:768px)
+{
+
+header
+
+{
+
+flex-direction: column;
+
+text-align: center;
+
+}
+
+}
